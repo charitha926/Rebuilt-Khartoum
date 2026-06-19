@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Outfit:wght@100..900&display=swap');
+
+:root {
+  --color-bg-primary: #C87951; 
+  --color-bg-secondary: #ebd3c2; 
+  --color-accent-clay: #8c4423; 
+  --color-accent-nile: #2f6a7d; 
+  --color-accent-highlight: #ffb703; 
+  --color-text-dark: #2d2d2d;
+  --color-text-light: #fdfbf7;
+  --color-glass-bg: rgba(253, 251, 247, 0.85);
+  --color-glass-border: rgba(255, 255, 255, 0.4);
+  --color-cream: #FFFDD0;
+  --color-cream-dark: #fbf6eb;
+
+  --font-heading: 'Fredoka', sans-serif;
+  --font-body: 'Outfit', sans-serif;
+  
+  --shadow-soft: 0 12px 32px 0 rgba(140, 68, 35, 0.2);
+  --shadow-hover: 0 16px 48px 0 rgba(140, 68, 35, 0.4);
+  --border-radius-lg: 32px;
+  --border-radius-md: 20px;
+  --border-radius-sm: 12px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-dark);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  font-size: clamp(3rem, 6vw, 5rem);
+  color: var(--color-text-light);
+  text-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+h2 {
+  font-size: clamp(2.2rem, 4.5vw, 3.5rem);
+  color: var(--color-accent-clay);
+  margin-bottom: 1rem;
+}
+
+p {
+  font-size: 1.15rem;
+  margin-bottom: 1.2rem;
+  color: #4a4a4a;
+}
+
+button {
+  cursor: pointer;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  border: none;
+  border-radius: var(--border-radius-sm);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+::-webkit-scrollbar {
+  width: 12px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(200, 121, 81, 0.1);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-accent-clay);
+  border-radius: 6px;
+}
